@@ -31,7 +31,7 @@
     # nix-ai themselves (nix-darwin) follow this input back onto their own to
     # keep a single instance.
     nix-ai = {
-      url = "github:dryvist/nix-ai?ref=v8";
+      url = "github:jpe-nix/nix-ai?ref=v8";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };

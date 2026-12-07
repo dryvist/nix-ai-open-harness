@@ -1661,13 +1661,13 @@
       "locked": {
         "lastModified": 1796580975,
         "narHash": "sha256-qY7BfgZQJTJK72O7agS1xKApRSx6GBEsdQwHx3CEK20=",
-        "owner": "dryvist",
+        "owner": "jpe-nix",
         "repo": "nix-ai",
         "rev": "1ebab2a838c5cb8cd6e1477cedd1c49f56c6d88e",
         "type": "github"
       },
       "original": {
-        "owner": "dryvist",
+        "owner": "jpe-nix",
         "ref": "v8",
         "repo": "nix-ai",
         "type": "github"
