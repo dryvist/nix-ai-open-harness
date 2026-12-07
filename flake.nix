@@ -2,11 +2,12 @@
   description = "Declarative local-LLM fallback harness for Crush and MiMoCode with Homebrew Goose configuration";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    pins.url = "github:jpe-nix/jpe-nix-inputs-pins?ref=v0";
+
+    nixpkgs.follows = "pins/nixpkgs-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager/master";
-      inputs.nixpkgs.follows = "nixpkgs";
+      follows = "pins/home-manager-unstable";
     };
 
     flake-parts = {
@@ -30,7 +31,7 @@
     # nix-ai themselves (nix-darwin) follow this input back onto their own to
     # keep a single instance.
     nix-ai = {
-      url = "github:dryvist/nix-ai?ref=v8";
+      url = "github:jpe-nix/nix-ai?ref=v8";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
